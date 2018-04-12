@@ -1,6 +1,6 @@
 #### **1.x**
 
-1. Install
+1. [Installation](1.x-Installation)
 2. Configuration
 3. Usage
 4. Variables
