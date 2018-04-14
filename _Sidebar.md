@@ -1,9 +1,10 @@
-#### **1.x**
+#### **[1.x](1.x)**
 
 1. [Installation](1.x-Installation)
 2. [Configuration](1.x-Configuration)
-3. Usage
-4. Variables
+3. [Usage](1.x-Usage)
+4. [Methods](1.x-Methods)
+5. [Variables](1.x-Variables)
 
 #### **2.x**
 
