@@ -1,4 +1,4 @@
-Welcome to the laravel-steam-login wiki!
+Please open the correct docs for the version you are using.
 
 ### 1.x Docs
 
