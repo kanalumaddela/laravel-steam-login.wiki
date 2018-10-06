@@ -8,4 +8,10 @@
 
 #### **2.x**
 
-1. Coming Soon
+1. [Installation](2.x-Installation)
+2. [Configuration](2.x-Configuration)
+3. [Usage](2.x-Usage)
+4. [Methods](2.x-Methods)
+  - SteamLoginInterface
+  - SteamLogin
+  - SteamUser
