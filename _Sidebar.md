@@ -12,6 +12,6 @@
 2. [Configuration](2.x-Configuration)
 3. [Usage](2.x-Usage)
 4. [Methods](2.x-Methods)
-    - SteamLoginInterface
-    - SteamLogin
+    - [SteamLoginInterface](2.x-Methods-SteamLoginInterface)
+    - [SteamLogin](2.x-Methods-SteamLogin)
     - SteamUser
