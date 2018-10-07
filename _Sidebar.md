@@ -6,7 +6,7 @@
 4. [Methods](1.x-Methods)
 5. [Variables](1.x-Variables)
 
-#### **2.x**
+#### **[2.x](2.x)**
 
 1. [Installation](2.x-Installation)
 2. [Configuration](2.x-Configuration)
