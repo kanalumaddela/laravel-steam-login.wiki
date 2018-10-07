@@ -14,4 +14,4 @@
 4. [Methods](2.x-Methods)
     - [SteamLoginInterface](2.x-Methods-SteamLoginInterface)
     - [SteamLogin](2.x-Methods-SteamLogin)
-    - SteamUser
+    - [SteamUser](2.x-Methods-SteamUser)
