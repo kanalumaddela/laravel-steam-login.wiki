@@ -16,3 +16,4 @@
     - [SteamLogin](2.x-Methods-SteamLogin)
     - [SteamUser](2.x-Methods-SteamUser)
 5. [Variables](2.x-Variables)
+    - [SteamUser](2.x-Variables-SteamUser)
