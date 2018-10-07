@@ -15,3 +15,4 @@
     - [SteamLoginInterface](2.x-Methods-SteamLoginInterface)
     - [SteamLogin](2.x-Methods-SteamLogin)
     - [SteamUser](2.x-Methods-SteamUser)
+5. [Variables](2.x-Variables)
