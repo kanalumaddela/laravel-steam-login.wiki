@@ -9,7 +9,7 @@
 #### **[2.x](2.x)**
 
 1. [Installation](2.x-Installation)
-2. [Configuration](2.x-Configuration) ([Laravel](2.x-Configuration-Laravel) / [Lumen](2.x-Configuration-Lumen))
+2. [Configuration](2.x-Configuration)
 3. [Usage](2.x-Usage)
 4. [Methods](2.x-Methods)
     - [SteamLoginInterface](2.x-Methods-SteamLoginInterface)
