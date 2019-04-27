@@ -10,4 +10,6 @@
 
 1. [Installation](2.x-Installation)
 2. [Configuration](2.x-Configuration)
-3. [Usage](2.x-Usage) ([Laravel](2.x-Usage-Laravel) / [Lumen](2.x-Usage-Lumen))
+3. [Usage](2.x-Usage)
+    - [Laravel](2.x-Usage-Laravel)
+    - [Lumen](2.x-Usage-Lumen)
